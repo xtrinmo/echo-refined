@@ -66,7 +66,9 @@ internal constructor(
         try {
           layerCoordinates.localPositionOf(coordinates)
         } catch (_: Exception) {
-          // TODO: outer transformations lead to wrong position calculation
+          // Known limitation: when coordinates live under outer transformations (e.g. nested
+// graphics layers or a different window), localPositionOf can fail or be inaccurate.
+// Fall back to window positions; documented in docs/KNOWN_LIMITATIONS.md.
           coordinates.positionInWindow() - layerCoordinates.positionInWindow()
         }
       translate(-offset.x, -offset.y)

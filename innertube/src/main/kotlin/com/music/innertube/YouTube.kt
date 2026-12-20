@@ -466,7 +466,7 @@ object YouTube {
               ?.thumbnails
               ?.lastOrNull()!!
               .url,
-          explicit = false, // TODO: Extract explicit badge for albums from YouTube response
+          explicit = false, // Known limitation: album header models do not expose explicit badges yet; see docs/KNOWN_LIMITATIONS.md
           description = description,
         )
       return@runCatching AlbumPage(
@@ -560,7 +560,7 @@ object YouTube {
               ?.thumbnails
               ?.lastOrNull()
               ?.url!!,
-          explicit = false, // TODO: Extract explicit badge for albums from YouTube response
+          explicit = false, // Known limitation: album header models do not expose explicit badges yet; see docs/KNOWN_LIMITATIONS.md
           description = description,
         )
       return@runCatching AlbumPage(

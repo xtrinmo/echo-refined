@@ -1,3 +1,14 @@
+> [!NOTE]
+> **Personal refined mirror.** This repository (`xtrinmo/echo-refined`) is a personal, experimental
+> refinement build of the open-source [Echo Music](https://github.com/EchoMusicApp/Echo-Music)
+> Android client, maintained by [xtrinmo](https://github.com/xtrinmo). It is **not** an official
+> Echo Music release and is not affiliated with or endorsed by the EchoMusicApp project. Upstream
+> source, community links, extensions, and release APKs live at
+> [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music). See
+> [`docs/REFINED.md`](docs/REFINED.md) for what is different here and
+> [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md) for known gaps. Licensed under GPL-3.0,
+> same as upstream.
+
 <div align="center">
   <img src="assets/banner.png" alt="Echo Music Logo"/>
 
@@ -246,7 +257,7 @@ Download the latest pre-compiled APK from the [Releases Page](https://github.com
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/EchoMusicApp/Echo-Music.git
+   git clone https://github.com/xtrinmo/echo-refined.git
    cd Echo-Music
    ```
 
